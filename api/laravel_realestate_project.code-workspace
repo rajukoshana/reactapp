@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Leaflet.Autocomplete-master"
+		},
+		{
+			"path": "../laravelapp"
+		}
+	],
+	"settings": {}
+}

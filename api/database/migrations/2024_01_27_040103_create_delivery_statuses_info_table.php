@@ -1,0 +1,36 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+    {
+        Schema::create('delivery_statuses_info', function (Blueprint $table) {
+            $table->increments('id');
+            $table->unsignedInteger('delivery_status_id')->default(0)->index('delivery_status_id');
+            $table->string('language_code', 2)->default('')->index('language_code');
+            $table->string('name', 64)->default('');
+            $table->string('description', 256)->default('');
+
+            $table->unique(['delivery_status_id', 'language_code'], 'delivery_status');
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        Schema::dropIfExists('delivery_statuses_info');
+    }
+};

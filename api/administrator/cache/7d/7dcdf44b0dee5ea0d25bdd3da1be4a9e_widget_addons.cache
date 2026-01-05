@@ -1,0 +1,1 @@
+"Warning: stream_socket_client(): SSL: Handshake timed out in ~/includes/wrappers/wrap_http.inc.php on line 66\r\nWarning: stream_socket_client(): Failed to enable crypto in ~/includes/wrappers/wrap_http.inc.php on line 66\r\nWarning: stream_socket_client(): unable to connect to ssl://www.litecart.net:443 (Unknown error) in ~/includes/wrappers/wrap_http.inc.php on line 66\r\n"

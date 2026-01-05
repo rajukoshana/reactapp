@@ -1,0 +1,197 @@
+## [2024-02-20 17:19:07] Request #######################################
+
+GET /feeds/discussions.rss HTTP/1.1
+Host: www.litecart.net
+User-Agent: LiteCart/2.5.5
+Content-Length: 0
+Connection: Close
+
+
+
+## [2024-02-20 17:19:08] Response — 9064 bytes transferred in 0.73 s ###
+
+HTTP/1.1 200 OK
+Connection: close
+set-cookie: PHPSESSID=7bt529b1fhj3co4qpujh2dndo5; path=/; secure
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+content-security-policy: frame-ancestors 'self';
+access-control-allow-origin: https://www.litecart.net/en/
+x-frame-options: SAMEORIGIN
+x-powered-by: LiteCart.net
+content-type: application/rss+xml; charset=utf-8
+transfer-encoding: chunked
+date: Wed, 21 Feb 2024 01:19:11 GMT
+server: LiteSpeed
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46"
+
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>LiteCart Forum Discussions</title>
+    <link>https://www.litecart.net/forums/index</link>
+    <description>The most recent forum activity.</description>
+    <language>en</language>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Stripe have insert swish]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21293/stripe-have-insert-swish</link>
+      <description></description>
+      <author><![CDATA[blixten19]]></author>
+      <pubDate>Tue, 20 Feb 2024 17:46:43 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Errors and Troubleshooting]]></category>
+      <title><![CDATA[Enable order confirmation email]]></title>
+      <link>https://www.litecart.net/en/forums/15/errors-and-troubleshooting/21288/enable-order-confirmation-email</link>
+      <description></description>
+      <author><![CDATA[sebastian]]></author>
+      <pubDate>Mon, 19 Feb 2024 04:21:41 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Images are not uploaded with 2.5.5]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21252/images-are-not-uploaded-with-255</link>
+      <description></description>
+      <author><![CDATA[vilaiporn]]></author>
+      <pubDate>Sun, 18 Feb 2024 19:31:15 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[General Discussions]]></category>
+      <title><![CDATA[Edit Product Options: additional price operator]]></title>
+      <link>https://www.litecart.net/en/forums/2/general-discussions/1206/edit-product-options-additional-price-operator</link>
+      <description></description>
+      <author><![CDATA[user996]]></author>
+      <pubDate>Sun, 18 Feb 2024 16:59:49 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Feed format to set on Google Shopping]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21275/feed-format-to-set-on-google-shopping</link>
+      <description></description>
+      <author><![CDATA[fritz]]></author>
+      <pubDate>Sun, 18 Feb 2024 16:56:54 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[General Discussions]]></category>
+      <title><![CDATA[Not sending emails...at all]]></title>
+      <link>https://www.litecart.net/en/forums/2/general-discussions/9716/not-sending-emailsat-all</link>
+      <description></description>
+      <author><![CDATA[user6536]]></author>
+      <pubDate>Sat, 17 Feb 2024 15:52:51 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[pre-order - Need Updating to 2.5.5]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21181/pre-order-need-updating-to-255</link>
+      <description></description>
+      <author><![CDATA[tomydevon]]></author>
+      <pubDate>Thu, 15 Feb 2024 15:49:09 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Errors and Troubleshooting]]></category>
+      <title><![CDATA[Failed sending mail via Gmail SMTP]]></title>
+      <link>https://www.litecart.net/en/forums/15/errors-and-troubleshooting/21259/failed-sending-mail-via-gmail-smtp</link>
+      <description></description>
+      <author><![CDATA[jatekabc]]></author>
+      <pubDate>Thu, 15 Feb 2024 15:02:59 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Feature Requests and New Ideas]]></category>
+      <title><![CDATA[EU omnibus directive (lowest price in 30 days)]]></title>
+      <link>https://www.litecart.net/en/forums/5/feature-requests-and-new-ideas/21248/eu-omnibus-directive-lowest-price-in-30-days</link>
+      <description></description>
+      <author><![CDATA[megamiska]]></author>
+      <pubDate>Wed, 14 Feb 2024 18:21:17 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Fixed percentage for a group]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/8013/fixed-percentage-for-a-group</link>
+      <description></description>
+      <author></author>
+      <pubDate>Wed, 14 Feb 2024 13:00:41 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[General Discussions]]></category>
+      <title><![CDATA[Where I can find it information about variable data?]]></title>
+      <link>https://www.litecart.net/en/forums/2/general-discussions/21254/where-i-can-find-it-information-about-variable-data</link>
+      <description></description>
+      <author><![CDATA[adamchaczka]]></author>
+      <pubDate>Tue, 13 Feb 2024 15:11:30 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[How to allow cookie to span multiple subdomains?]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21244/how-to-allow-cookie-to-span-multiple-subdomains</link>
+      <description></description>
+      <author><![CDATA[s22_tech]]></author>
+      <pubDate>Tue, 13 Feb 2024 00:16:45 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Business, SEO, and Marketing]]></category>
+      <title><![CDATA[Facebook Conversion API in Litecart]]></title>
+      <link>https://www.litecart.net/en/forums/23/business-seo-and-marketing/19307/facebook-conversion-api-in-litecart</link>
+      <description></description>
+      <author><![CDATA[valdeo]]></author>
+      <pubDate>Mon, 12 Feb 2024 17:54:57 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[General Discussions]]></category>
+      <title><![CDATA[Facebook pixel configuration with all the events]]></title>
+      <link>https://www.litecart.net/en/forums/2/general-discussions/13634/facebook-pixel-configuration-with-all-the-events</link>
+      <description></description>
+      <author></author>
+      <pubDate>Mon, 12 Feb 2024 17:52:41 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Installation and Configuration]]></category>
+      <title><![CDATA[Referens on the order]]></title>
+      <link>https://www.litecart.net/en/forums/3/installation-and-configuration/21240/referens-on-the-order</link>
+      <description></description>
+      <author><![CDATA[blixten19]]></author>
+      <pubDate>Sun, 11 Feb 2024 22:10:17 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Installing on LC version 2.5.5.]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21239/installing-on-lc-version-255</link>
+      <description></description>
+      <author><![CDATA[fritz]]></author>
+      <pubDate>Sun, 11 Feb 2024 15:11:08 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Feature Requests and New Ideas]]></category>
+      <title><![CDATA[Make "The store is in maintenance mode" a global message]]></title>
+      <link>https://www.litecart.net/en/forums/5/feature-requests-and-new-ideas/21218/make-the-store-is-in-maintenance-mode-a-global-message</link>
+      <description></description>
+      <author><![CDATA[s22_tech]]></author>
+      <pubDate>Sat, 10 Feb 2024 23:02:40 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Can i use single purchase add ons for my multiple stores?]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21237/can-i-use-single-purchase-add-ons-for-my-multiple-stores</link>
+      <description></description>
+      <author><![CDATA[skytechnology]]></author>
+      <pubDate>Sat, 10 Feb 2024 17:42:07 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Add-ons]]></category>
+      <title><![CDATA[Can anyone boast about their website using this add-on?]]></title>
+      <link>https://www.litecart.net/en/forums/7/add-ons/21211/can-anyone-boast-about-their-website-using-this-add-on</link>
+      <description></description>
+      <author><![CDATA[adamchaczka]]></author>
+      <pubDate>Fri, 09 Feb 2024 13:50:56 +0000</pubDate>
+    </item>
+    <item>
+      <category><![CDATA[Errors and Troubleshooting]]></category>
+      <title><![CDATA[How to configure language domain?]]></title>
+      <link>https://www.litecart.net/en/forums/15/errors-and-troubleshooting/21208/how-to-configure-language-domain</link>
+      <description></description>
+      <author><![CDATA[alins]]></author>
+      <pubDate>Fri, 09 Feb 2024 09:57:28 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
